@@ -1,0 +1,11 @@
+version: "0.1.0"
+description: "C++ coroutine interface for ESP-IDF event receivers"
+url: "https://github.com/dvd0bvb/BrilliantESPEventAwaitable"
+dependencies:
+  idf: ">=6.1"
+  BrilliantESPEventLoop:
+    git: https://github.com/dvd0bvb/BrilliantESPEventLoop
+  BrilliantESPRingBuffer:
+    git: https://github.com/dvd0bvb/BrilliantESPRingBuffer
+  esp_boost_capy:
+    git: https://github.com/dvd0bvb/esp_boost_capy

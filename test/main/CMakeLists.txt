@@ -1,0 +1,18 @@
+idf_component_register(
+  SRCS
+    "main.cpp"
+    "EventAwaitableTests.cpp"
+    "EventAwaitableBenchmarks.cpp"
+    "EventAwaitableCostBenchmarks.cpp"
+  REQUIRES
+    BrilliantESPEventAwaitable
+  PRIV_REQUIRES
+    unity
+    freertos
+    pthread
+    esp_event
+    esp_timer
+    heap
+    log
+  WHOLE_ARCHIVE
+)

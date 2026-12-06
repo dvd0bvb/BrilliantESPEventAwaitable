@@ -1,0 +1,6 @@
+build
+.cache
+**/dependencies.lock
+**/sdkconfig*
+.vscode
+managed_components
